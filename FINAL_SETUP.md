@@ -125,7 +125,7 @@ Each proposal shows:
 ### Pinata Credentials (in .env)
 ```bash
 PINATA_JWT=eyJhbGci...
-PINATA_API_KEY=94235f2026052a1bcd38
+PINATA_API_KEY=your_pinata_api_key
 PINATA_API_SECRET=e3607c8e...
 ```
 
